@@ -1,0 +1,11 @@
+このフォルダに、効果音や BGM の音ファイル（.wav / .mp3）を入れてください。
+
+・効果音 … アイテムに当たったときに鳴らす音（SoundItem の AudioSource に設定）
+・BGM   … ずっと流す音楽（空オブジェクト＋AudioSource、Loop ON）
+
+【無料で使える音素材の例】
+・OtoLogic       https://otologic.jp/
+・効果音ラボ      https://soundeffect-lab.info/
+・フリーBGM DOVA  https://dova-s.jp/
+
+※ 使った音の「出典（どこで手に入れたか）」は必ずメモしておきましょう。
